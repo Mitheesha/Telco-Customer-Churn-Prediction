@@ -1,13 +1,4 @@
-<div align="center">
-  <h1>Telco Customer Churn Prediction</h1>
-  <p><strong>CM2604 - Machine Learning | BSc (Hons) Artificial Intelligence and Data Science</strong></p>
-  <p>
-    <strong>Author:</strong> Mitheesha Gamage &nbsp;|&nbsp; 
-    <strong>IIT ID:</strong> 20240687 &nbsp;|&nbsp; 
-    <strong>RGU ID:</strong> 2522820
-  </p>
-</div>
-
+<h1 align="center">Telco Customer Churn Prediction</h1>
 <hr />
 
 <h2>1. Project Overview</h2>
